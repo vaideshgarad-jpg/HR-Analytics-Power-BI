@@ -1,6 +1,5 @@
 # HR Analytics Dashboard | Power BI
 
-![Dashboard](images/dashboard.png)
 
 ## 📌 Project Overview
 This project analyses **1,470 employees** to understand why people leave and what the workforce looks like. The interactive Power BI dashboard tracks headcount, attrition and demographics, and shows which groups are at the highest risk of leaving.
